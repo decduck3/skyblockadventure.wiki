@@ -45,7 +45,7 @@ This is the most basic bot code. When you send the message "hello" is responds "
 To run a bot, you need `node.js`. Download [here](https://nodejs.org/en/download/)  
 But before you can run it, there are a couple things you need to do. Open up a terminal, and use the `cd` command to navigate to your bot's folder. Now enter these two commands:
 ```
-npm i discord.js
+npm i discord.io
 npm i winston
 ```
 All done! Now you can run:
